@@ -1,9 +1,7 @@
 {
   "version": 1,
+  "admins": ["ihqo"],
   "badges": {
     "legacy": "badges/legacy.png"
-  },
-  "players": {
-    "d7289ce371c64eecadb45a1da832e1c2": { "badge": "legacy" }
   }
 }
