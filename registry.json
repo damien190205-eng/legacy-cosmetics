@@ -1,6 +1,7 @@
 {
   "version": 1,
   "admins": ["ihqo"],
+  "legacyPlus": [],
   "badges": {
     "legacy": "badges/legacy.png"
   }
